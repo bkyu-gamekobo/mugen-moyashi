@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>無限もやし</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>🌱 無限もやし</h1>
+
+    <div id="status">
+      <div id="moyashi-count">0 本</div>
+      <div id="per-second">毎秒: 0.0 本</div>
+      <div id="goal">目標まで: 1,000,000 本</div>
+    </div>
+
+    <button id="click-btn">もやしを育てる</button>
+
+    <section id="shop">
+      <h2>設備ショップ</h2>
+      <div id="equipment-list"></div>
+    </section>
+
+    <div id="footer">
+      <button id="reset-btn">リセット</button>
+    </div>
+  </div>
+
+  <div id="clear-screen" class="hidden">
+    <h2>🎉 クリア！</h2>
+    <p>もやし 1,000,000本 達成！</p>
+    <p>おめでとうございます。<br>あなたは無限のもやしを手に入れた。</p>
+    <button id="play-again-btn">もう一度</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
